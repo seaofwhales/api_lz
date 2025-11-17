@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="theme-toggle" onclick="toggleTheme()">
+        <span>🌓</span>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="logo">👤</div>
+            <h2>Создание аккаунта</h2>
+            <p class="subtitle">Заполните данные для регистрации</p>
+        </div>
+
+        {% if error %}
+        <div class="alert alert-error">
+            {{ error }}
+        </div>
+        {% endif %}
+        
+        {% if message %}
+        <div class="alert alert-success">
+            {{ message }}
+        </div>
+        {% endif %}
+
+        <form method="post" action="/register" enctype="multipart/form-data">
+            <div class="form-group">
+                <input type="text" name="username" placeholder="Имя пользователя" required>
+                <div class="input-group">
+                    <input type="password" id="password" name="password" placeholder="Пароль" required>
+                    <button type="button" class="password-toggle" onclick="togglePassword()">👁️</button>
+                </div>
+                <input type="file" name="avatar" accept="image/*">
+                <input type="text" name="admin_login" placeholder="Логин администратора" required>
+                <input type="password" name="admin_password" placeholder="Пароль администратора" required>
+            </div>
+            
+            <button type="submit" class="btn">Зарегистрировать</button>
+        </form>
+        
+        <button onclick="window.location.href='/login'" class="btn btn-secondary">
+            Назад к входу
+        </button>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

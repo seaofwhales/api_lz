@@ -1,0 +1,121 @@
+2025-11-14 16:28:12,496 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:29:31,012 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:29:45,232 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:29:48,116 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:29:49,780 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:29:52,141 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:30:27,024 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-11-14 16:30:50,440 [INFO] app - 127.0.0.1 - GET / - 200 (0.017s)
+2025-11-14 16:30:50,628 [INFO] app - 127.0.0.1 - GET /static/style.css - 200 (0.071s)
+2025-11-14 16:30:50,680 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:30:57,855 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:30:57,877 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:30:57,879 [INFO] app - 127.0.0.1 - POST /login - 200 (0.026s)
+2025-11-14 16:30:57,921 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:32:35,396 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:32:35,399 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:32:35,400 [INFO] app - 127.0.0.1 - POST /login - 200 (0.005s)
+2025-11-14 16:32:35,440 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:32:37,016 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:32:37,020 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:32:37,021 [INFO] app - 127.0.0.1 - POST /login - 200 (0.007s)
+2025-11-14 16:32:37,063 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:32:41,335 [INFO] app - Попытка входа пользователя pim  с IP 127.0.0.1
+2025-11-14 16:32:41,339 [WARNING] app - Неверный пароль для пользователя pim 
+2025-11-14 16:32:41,340 [INFO] app - 127.0.0.1 - POST /login - 200 (0.007s)
+2025-11-14 16:32:41,379 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:33:00,548 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:33:00,551 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:33:00,553 [INFO] app - 127.0.0.1 - POST /login - 200 (0.007s)
+2025-11-14 16:33:00,598 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:33:25,078 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:33:25,081 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:33:25,082 [INFO] app - 127.0.0.1 - POST /login - 200 (0.008s)
+2025-11-14 16:33:25,121 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:33:26,448 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:33:26,452 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:33:26,453 [INFO] app - 127.0.0.1 - POST /login - 200 (0.008s)
+2025-11-14 16:33:26,492 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:33:26,752 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:33:26,755 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:33:26,757 [INFO] app - 127.0.0.1 - POST /login - 200 (0.007s)
+2025-11-14 16:33:26,794 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:33:26,904 [INFO] app - Попытка входа пользователя pim с IP 127.0.0.1
+2025-11-14 16:33:26,908 [WARNING] app - Неверный пароль для пользователя pim
+2025-11-14 16:33:26,909 [INFO] app - 127.0.0.1 - POST /login - 200 (0.007s)
+2025-11-14 16:33:26,948 [INFO] app - 127.0.0.1 - GET / - 200 (0.002s)
+2025-11-14 16:33:32,904 [INFO] app - Попытка входа пользователя pim  с IP 127.0.0.1
+2025-11-14 16:33:32,908 [WARNING] app - Неверный пароль для пользователя pim 
+2025-11-14 16:33:32,910 [INFO] app - 127.0.0.1 - POST /login - 200 (0.007s)
+2025-11-14 16:33:32,955 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:33:44,837 [INFO] app - Попытка входа пользователя admin с IP 127.0.0.1
+2025-11-14 16:33:44,839 [WARNING] app - Неверный пароль для пользователя admin
+2025-11-14 16:33:44,840 [INFO] app - 127.0.0.1 - POST /login - 200 (0.004s)
+2025-11-14 16:33:44,875 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:37:29,323 [INFO] app - 127.0.0.1 - GET / - 200 (0.008s)
+2025-11-14 16:37:29,490 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:37:38,875 [INFO] app - Попытка входа пользователя admin с IP 127.0.0.1
+2025-11-14 16:37:38,897 [WARNING] app - Неверный пароль — admin
+2025-11-14 16:37:38,899 [INFO] app - 127.0.0.1 - POST /login - 200 (0.024s)
+2025-11-14 16:37:38,940 [INFO] app - 127.0.0.1 - GET / - 200 (0.001s)
+2025-11-14 16:39:03,873 [INFO] app - Попытка входа пользователя admin с IP 127.0.0.1
+2025-11-14 16:39:03,877 [INFO] app - Пользователь admin успешно вошёл (session_id=a448e853-b1fa-43a3-bd1f-988e72fb025e, role=admin)
+2025-11-14 16:39:03,878 [INFO] app - 127.0.0.1 - POST /login - 302 (0.006s)
+2025-11-14 16:39:03,884 [INFO] app - Сессия a448e853-b1fa-43a3-bd1f-988e72fb025e обновлена (/home/admin)
+2025-11-14 16:39:03,889 [INFO] app - 127.0.0.1 - GET /home/admin - 200 (0.004s)
+2025-11-14 16:39:03,906 [INFO] app - 127.0.0.1 - GET /static/script.js - 307 (0.001s)
+2025-11-14 16:39:03,923 [INFO] app - Сессия a448e853-b1fa-43a3-bd1f-988e72fb025e обновлена (/404)
+2025-11-14 16:39:03,929 [INFO] app - 127.0.0.1 - GET /404 - 200 (0.005s)
+2025-11-14 16:39:03,946 [INFO] app - Сессия a448e853-b1fa-43a3-bd1f-988e72fb025e обновлена (/favicon.ico)
+2025-11-14 16:39:03,947 [INFO] app - 127.0.0.1 - GET /favicon.ico - 307 (0.001s)
+2025-11-14 16:39:03,951 [INFO] app - Сессия a448e853-b1fa-43a3-bd1f-988e72fb025e обновлена (/404)
+2025-11-14 16:39:03,952 [INFO] app - 127.0.0.1 - GET /404 - 200 (0.001s)
+2025-11-14 16:39:05,894 [INFO] app - Сессия a448e853-b1fa-43a3-bd1f-988e72fb025e обновлена (/favicon.ico)
+2025-11-14 16:39:05,897 [INFO] app - 127.0.0.1 - GET /favicon.ico - 307 (0.001s)
+2025-11-14 16:39:05,901 [INFO] app - Сессия a448e853-b1fa-43a3-bd1f-988e72fb025e обновлена (/404)
+2025-11-14 16:39:05,903 [INFO] app - 127.0.0.1 - GET /404 - 200 (0.001s)
+2025-11-14 16:39:09,149 [INFO] app - Попытка входа пользователя admin с IP 127.0.0.1
+2025-11-14 16:39:09,152 [INFO] app - Пользователь admin успешно вошёл (session_id=7d766c4c-7b48-4778-a7f3-35dd72ec6658, role=admin)
+2025-11-14 16:39:09,152 [INFO] app - 127.0.0.1 - POST /login - 302 (0.005s)
+2025-11-14 16:39:09,156 [INFO] app - Сессия 7d766c4c-7b48-4778-a7f3-35dd72ec6658 обновлена (/home/admin)
+2025-11-14 16:39:09,157 [INFO] app - 127.0.0.1 - GET /home/admin - 200 (0.001s)
+2025-11-14 16:39:09,178 [INFO] app - 127.0.0.1 - GET /static/script.js - 307 (0.001s)
+2025-11-14 16:39:09,185 [INFO] app - Сессия 7d766c4c-7b48-4778-a7f3-35dd72ec6658 обновлена (/404)
+2025-11-14 16:39:09,187 [INFO] app - 127.0.0.1 - GET /404 - 200 (0.001s)
+2025-11-14 16:39:09,207 [INFO] app - Сессия 7d766c4c-7b48-4778-a7f3-35dd72ec6658 обновлена (/favicon.ico)
+2025-11-14 16:39:09,208 [INFO] app - 127.0.0.1 - GET /favicon.ico - 307 (0.001s)
+2025-11-14 16:39:09,215 [INFO] app - Сессия 7d766c4c-7b48-4778-a7f3-35dd72ec6658 обновлена (/404)
+2025-11-14 16:39:09,217 [INFO] app - 127.0.0.1 - GET /404 - 200 (0.001s)
+2025-11-17 19:21:02,657 [ERROR] fastapi - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
